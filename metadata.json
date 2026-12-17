@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix muggu",
+  "description": "Floor Art \u0026 Rangoli Contests Arena — explore Muggu competitions, draw symmetrical Chukkalu \u0026 Brahma Mudi knots, judge anonymously, and cast community votes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
